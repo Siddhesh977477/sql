@@ -1,0 +1,34 @@
+
+Sample Output for SQL Project
+
+1. SELECT * FROM Students;
+-----------------------------------------
+student_id | name         | email                    | department
+1          | Amit Sharma  | amit@example.com         | CSE
+2          | Priya Mehta  | priya@example.com        | ECE
+3          | Rohit Jain   | rohit@example.com        | IT
+
+2. SELECT * FROM Courses;
+-----------------------------------------
+course_id | course_name                     | credits
+101       | Data Structures                 | 4
+102       | Database Management Systems     | 3
+103       | Operating Systems               | 4
+
+3. SELECT name FROM Students WHERE department='CSE';
+----------------------------------------------------
+Amit Sharma
+
+4. JOIN Query Output:
+----------------------------------------------------
+name         | course_name                     | grade
+Amit Sharma  | Data Structures                 | A
+Amit Sharma  | Database Management Systems     | B
+Priya Mehta  | Data Structures                 | A
+Rohit Jain   | Operating Systems               | B
+
+5. UPDATE & DELETE acknowledgment
+----------------------------------------------------
+1 row updated (email changed)
+1 row deleted (enroll_id = 4)
+
